@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" role="img" aria-labelledby="t d">
+  <title id="t">Two Rivers opening assignments</title>
+  <desc id="d">Both APCs take separate high-value flags. The guard supports the second and a scout goes to the remaining flag, if present.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#21394c" stroke-width="1"/></pattern>
+    <marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#60e7ce"/></marker>
+  </defs>
+  <rect width="900" height="276" rx="15" fill="#0e1c29"/>
+  <rect x="21" y="18" width="490" height="240" rx="8" fill="url(#grid)" stroke="#28485b"/>
+  <path d="M309 18V78L255 123V181L309 224V258" stroke="#234c78" stroke-width="26" fill="none"/>
+  <path d="M284 51H335M233 147H276M280 229H329" stroke="#31485c" stroke-width="18"/>
+  <path d="M169 89H218V114H169ZM360 80H386V132H360ZM178 201H224V227H178Z" fill="#465264"/>
+  <g fill="none" stroke="#60e7ce" stroke-width="3" stroke-linejoin="round" marker-end="url(#end)">
+    <path d="M101 94L151 51H386"/><path d="M101 183H236L289 229H415"/>
+    <path d="M101 135L147 147H347" stroke-dasharray="6 5"/>
+    <path d="M101 213L143 196L232 195L282 238H366" stroke-dasharray="6 5"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#e7f1f8">
+    <text x="42" y="99">APC 1</text><text x="42" y="140">Scout</text><text x="42" y="188">APC 2</text><text x="42" y="218">Guard</text>
+    <g fill="#0b302f" stroke="#60e7ce" stroke-width="1.5"><circle cx="412" cy="51" r="21"/><circle cx="441" cy="229" r="21"/><circle cx="373" cy="147" r="21"/></g>
+    <g font-weight="bold" text-anchor="middle"><text x="412" y="56">A</text><text x="441" y="234">B</text><text x="373" y="152">C</text></g>
+    <text x="543" y="53" font-size="12" letter-spacing="2" fill="#60e7ce">TWO RIVERS   /   OPENING</text>
+    <text x="543" y="91" font-size="24" font-weight="bold">Split the scoring roles</text>
+    <text x="543" y="126">A and B are the two highest-value flags.</text>
+    <text x="543" y="151">The scout covers C when it exists.</text>
+    <text x="543" y="176">The guard starts toward B.</text>
+    <path d="M543 198H863" stroke="#335063"/>
+    <text x="543" y="224" fill="#adc5d9" font-size="14">Dashed routes can change every 25 ticks.</text>
+  </g>
+</svg>
